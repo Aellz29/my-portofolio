@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-brand: #2563eb;
+}
+
+/* Pastikan layer base tidak terhapus otomatis oleh compiler */
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-800;
+  }
+}
